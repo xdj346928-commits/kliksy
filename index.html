@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Kliksy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #F8F9FA;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px;
+      background: linear-gradient(135deg, #007BFF, #00C853);
+      color: white;
+    }
+
+    header img {
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+
+    .hero {
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      color: #007BFF;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      margin-top: 20px;
+      background: #00C853;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* SECCIÓN FEATURES */
+
+    .features {
+      padding: 80px 20px;
+      background: white;
+    }
+
+    .features h2 {
+      color: #007BFF;
+      margin-bottom: 40px;
+    }
+
+    .features-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .feature-card {
+      background: #F8F9FA;
+      padding: 30px;
+      border-radius: 15px;
+      width: 250px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+    }
+
+    footer {
+      padding: 20px;
+      background: #212529;
+      color: white;
+      margin-top: 50px;
+    }
+
+    /* ANIMACIONES */
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .fade-in-delay {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards;
+      animation-delay: 0.5s;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 768px) {
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+
+      .features-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .feature-card {
+        width: 90%;
+      }
+
+      header {
+        padding: 30px 15px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <!-- Si tienes logo.png en la carpeta, descomenta la línea siguiente -->
+  <!-- <img src="logo.png" alt="Kliksy Logo" width="120"> -->
+  <h1>Kliksy</h1>
+  <p>Haz clic. Comparte.</p>
+</header>
+
+<section class="hero fade-in">
+  <h2>Comparte tus momentos al instante</h2>
+  <p>Sube fotos, conecta con amigos y descubre contenido increíble.</p>
+  <a href="#" class="btn">Próximamente</a>
+</section>
+
+<section class="features fade-in-delay">
+  <h2>¿Por qué usar Kliksy?</h2>
+
+  <div class="features-container">
+
+    <div class="feature-card">
+      <h3>📸 Comparte Fotos</h3>
+      <p>Sube tus momentos favoritos en segundos.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>❤️ Conecta</h3>
+      <p>Sigue a tus amigos y descubre contenido nuevo.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>⚡ Rápido y Seguro</h3>
+      <p>Experiencia fluida con protección de tus datos.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Kliksy. Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
